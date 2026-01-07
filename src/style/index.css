@@ -3,7 +3,7 @@
 body {
   box-sizing: border-box;
   font-family: "Poppins";
-  caret-color: transparent;
+  /* caret-color: transparent; */
 }
 
 p {
@@ -53,7 +53,6 @@ p {
   font-family: "Poppins";
   font-weight: 700;
   font-size: 40px;
-  text-transform: uppercase;
 }
 
 .header-blue {
@@ -92,7 +91,11 @@ p {
   align-items: center;
   column-gap: 12px;
 }
-
+.DefaultScreen-unit {
+  font-size: 24px;
+  align-self: self-start;
+  padding-top: 45px;
+}
 .city-name {
   color: #ffffff;
   font-family: "Poppins";
@@ -104,6 +107,26 @@ p {
   font-weight: 400;
   font-size: 18px;
   font-family: "Poppins";
+}
+
+.temperature-value {
+  font-size: 144px;
+}
+
+.weather-info-row {
+  display: flex;
+  align-items: center;
+  margin-top: 60px;
+  width: 100%;
+  column-gap: 16px;
+}
+
+.weather-info-row.secondary {
+  margin-top: 24px;
+}
+
+.divider {
+  margin: 0 8px;
 }
 
 .temp-container {
@@ -119,7 +142,7 @@ p {
   margin-right: 4px;
 }
 
-.weather-info-subtile {
+.weather-info-subtitle {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -212,6 +235,63 @@ p {
   /* text-align: center; */
 }
 
+.weather-info-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.left-block {
+  width: 30%;
+}
+
+.weather-icon {
+  width: 48px;
+  height: 48px;
+}
+
+.date-text {
+  padding-left: 30px;
+}
+
+.center-block {
+  width: auto;
+}
+
+.main-temp {
+  font-size: 144px;
+}
+
+.unit-symbol {
+  font-size: 24px;
+  align-self: start;
+  padding-top: 45px;
+}
+
+.right-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-row {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  column-gap: 16px;
+}
+
+.margin-top-24 {
+  margin-top: 24px;
+}
+
+.daily-forecast-section {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+  column-gap: 12px;
+}
+
 .forecast-title {
   color: #fff;
   text-align: center;
@@ -283,4 +363,15 @@ p {
   line-height: normal;
   text-transform: uppercase;
   padding-bottom: 20px;
+}
+
+.loader {
+  width: 48px;
+  height: 48px;
+  border: 5px solid #fff;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
 }
